@@ -1,0 +1,180 @@
+{
+  "version": 2,
+  "dgSpecHash": "9WZtaniGdoI=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\massini913471\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
+    "C:\\Users\\massini913471\\.nuget\\packages\\microsoft.entityframeworkcore\\9.0.0\\microsoft.entityframeworkcore.9.0.0.nupkg.sha512",
+    "C:\\Users\\massini913471\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\9.0.0\\microsoft.entityframeworkcore.relational.9.0.0.nupkg.sha512",
+    "C:\\Users\\massini913471\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "C:\\Users\\massini913471\\.nuget\\packages\\microsoft.extensions.caching.memory\\9.0.0\\microsoft.extensions.caching.memory.9.0.0.nupkg.sha512",
+    "C:\\Users\\massini913471\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.0\\microsoft.extensions.configuration.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\massini913471\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.0\\microsoft.extensions.dependencyinjection.9.0.0.nupkg.sha512",
+    "C:\\Users\\massini913471\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.0\\microsoft.extensions.dependencyinjection.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\massini913471\\.nuget\\packages\\microsoft.extensions.logging\\9.0.0\\microsoft.extensions.logging.9.0.0.nupkg.sha512",
+    "C:\\Users\\massini913471\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.0\\microsoft.extensions.logging.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\massini913471\\.nuget\\packages\\microsoft.extensions.options\\9.0.0\\microsoft.extensions.options.9.0.0.nupkg.sha512",
+    "C:\\Users\\massini913471\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.0\\microsoft.extensions.primitives.9.0.0.nupkg.sha512",
+    "C:\\Users\\massini913471\\.nuget\\packages\\mysqlconnector\\2.4.0\\mysqlconnector.2.4.0.nupkg.sha512",
+    "C:\\Users\\massini913471\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.11\\microsoft.netcore.app.ref.9.0.11.nupkg.sha512",
+    "C:\\Users\\massini913471\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.11\\microsoft.windowsdesktop.app.ref.9.0.11.nupkg.sha512",
+    "C:\\Users\\massini913471\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.11\\microsoft.aspnetcore.app.ref.9.0.11.nupkg.sha512",
+    "C:\\Users\\massini913471\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\9.0.11\\microsoft.netcore.app.host.win-x64.9.0.11.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.\r\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Ocorreu um erro ao obter os dados de vulnerabilidade do pacote: Não é possível carregar o índice de serviço para a origem https://tegmasoftware.pkgs.visualstudio.com/_packaging/desenvolvimento/nuget/v3/index.json.",
+      "projectPath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\massini913471\\source\\repos\\GymAIPlannerBackend\\GymAI.Api.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
