@@ -16,10 +16,11 @@ public class AuthService : IAuthService
     private readonly IUsuarioRepository _repo;
     private readonly JwtSettings _jwt;
     private readonly ILogger<AuthService> _logger;
+    private readonly IHostEnvironment _environment;
 
-    public AuthService(IUsuarioRepository repo, IOptions<JwtSettings> jwt, ILogger<AuthService> logger)
+    public AuthService(IUsuarioRepository repo, IOptions<JwtSettings> jwt, ILogger<AuthService> logger, IHostEnvironment environment)
     {
-        _repo = repo; _jwt = jwt.Value; _logger = logger;
+        _repo = repo; _jwt = jwt.Value; _logger = logger; _environment = environment;
     }
 
     public async Task<Result<AuthResponse>> RegistrarAsync(RegisterRequest request)
@@ -28,17 +29,18 @@ public class AuthService : IAuthService
         {
             if (string.IsNullOrWhiteSpace(request.Nome) || string.IsNullOrWhiteSpace(request.Email) || string.IsNullOrWhiteSpace(request.Senha))
                 return Result<AuthResponse>.Fail("Preencha nome, e-mail e senha.");
-            if (await _repo.EmailExisteAsync(request.Email))
+            var email = request.Email.Trim().ToLower();
+            if (await _repo.EmailExisteAsync(email))
                 return Result<AuthResponse>.Fail("E-mail já cadastrado.");
 
-            var usuario = new Usuario { Nome = request.Nome.Trim(), Email = request.Email.Trim().ToLower(), SenhaHash = BCrypt.Net.BCrypt.HashPassword(request.Senha) };
+            var usuario = new Usuario { Nome = request.Nome.Trim(), Email = email, SenhaHash = BCrypt.Net.BCrypt.HashPassword(request.Senha) };
             await _repo.IncluirAsync(usuario);
             return Result<AuthResponse>.Ok(GerarToken(usuario), "Usuário registrado com sucesso.");
         }
         catch (Exception ex)
         {
             _logger.LogError(ex, "Erro ao registrar usuário");
-            return Result<AuthResponse>.Fail("Erro interno ao registrar usuário.");
+            return Result<AuthResponse>.Fail("Erro interno ao registrar usuário.", GetDevelopmentError(ex));
         }
     }
 
@@ -54,8 +56,15 @@ public class AuthService : IAuthService
         catch (Exception ex)
         {
             _logger.LogError(ex, "Erro ao efetuar login");
-            return Result<AuthResponse>.Fail("Erro interno ao efetuar login.");
+            return Result<AuthResponse>.Fail("Erro interno ao efetuar login.", GetDevelopmentError(ex));
         }
+    }
+
+    private string[] GetDevelopmentError(Exception ex)
+    {
+        return _environment.IsDevelopment()
+            ? new[] { ex.GetBaseException().Message }
+            : Array.Empty<string>();
     }
 
     private AuthResponse GerarToken(Usuario usuario)

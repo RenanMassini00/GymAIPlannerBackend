@@ -8,7 +8,8 @@ public class TreinoService : ITreinoService
     private readonly IAiWorkoutService _ai;
     private readonly ITreinoRepository _repo;
     private readonly ILogger<TreinoService> _logger;
-    public TreinoService(IAiWorkoutService ai, ITreinoRepository repo, ILogger<TreinoService> logger) { _ai = ai; _repo = repo; _logger = logger; }
+    private readonly IHostEnvironment _environment;
+    public TreinoService(IAiWorkoutService ai, ITreinoRepository repo, ILogger<TreinoService> logger, IHostEnvironment environment) { _ai = ai; _repo = repo; _logger = logger; _environment = environment; }
     public async Task<Result<TreinoResponse>> GerarComIaAsync(int usuarioId, GerarTreinoIaRequest request)
     {
         try
@@ -22,8 +23,16 @@ public class TreinoService : ITreinoService
     }
     public async Task<Result<List<TreinoResponse>>> ListarAsync(int usuarioId)
     {
-        var treinos = await _repo.ListarPorUsuarioAsync(usuarioId);
-        return Result<List<TreinoResponse>>.Ok(treinos.Select(MapResumo).ToList());
+        try
+        {
+            var treinos = await _repo.ListarPorUsuarioAsync(usuarioId);
+            return Result<List<TreinoResponse>>.Ok(treinos.Select(MapResumo).ToList());
+        }
+        catch (Exception ex)
+        {
+            _logger.LogError(ex, "Erro ao listar treinos");
+            return Result<List<TreinoResponse>>.Fail("Erro interno ao listar treinos.", GetDevelopmentError(ex));
+        }
     }
     public async Task<Result<TreinoResponse>> ObterAsync(int usuarioId, int treinoId)
     {
@@ -37,6 +46,7 @@ public class TreinoService : ITreinoService
         await _repo.DesativarAsync(treino);
         return Result<bool>.Ok(true, "Treino excluído com sucesso.");
     }
+    private string[] GetDevelopmentError(Exception ex) => _environment.IsDevelopment() ? new[] { ex.GetBaseException().Message } : Array.Empty<string>();
     private static TreinoResponse MapResumo(Treino x) => new() { Id = x.Id, Nome = x.Nome, Objetivo = x.Objetivo, Descricao = x.Descricao, CriadoEm = x.CriadoEm };
     private static TreinoResponse Map(Treino x) => new()
     {

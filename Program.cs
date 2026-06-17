@@ -13,9 +13,14 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.Configure<JwtSettings>(builder.Configuration.GetSection("JwtSettings"));
 builder.Services.Configure<AiSettings>(builder.Configuration.GetSection("AiSettings"));
 
-var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")!;
+var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
+    ?? throw new InvalidOperationException("Connection string 'DefaultConnection' nao encontrada.");
+
+var mySqlServerVersion = ServerVersion.Parse(
+    builder.Configuration["Database:ServerVersion"] ?? "8.0.36-mysql");
+
 builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString)));
+    options.UseMySql(connectionString, mySqlServerVersion));
 
 builder.Services.AddScoped<IUsuarioRepository, UsuarioRepository>();
 builder.Services.AddScoped<IPerfilAlunoRepository, PerfilAlunoRepository>();
@@ -84,6 +89,21 @@ builder.Services.AddSwaggerGen(options =>
 });
 
 var app = builder.Build();
+
+if (app.Environment.IsDevelopment() && builder.Configuration.GetValue<bool>("Database:EnsureCreatedOnStartup"))
+{
+    try
+    {
+        using var scope = app.Services.CreateScope();
+        var dbContext = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+        await dbContext.Database.EnsureCreatedAsync();
+        await DatabaseInitializer.EnsureTablesCreatedAsync(dbContext);
+    }
+    catch (Exception ex)
+    {
+        app.Logger.LogWarning(ex, "Nao foi possivel inicializar o banco de dados automaticamente.");
+    }
+}
 
 app.UseSwagger();
 app.UseSwaggerUI();

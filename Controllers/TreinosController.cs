@@ -14,7 +14,11 @@ public class TreinosController : ControllerBase
     [HttpPost("gerar-com-ia")]
     public async Task<IActionResult> Gerar(GerarTreinoIaRequest request) { var result = await _service.GerarComIaAsync(User.GetUserId(), request); return result.Success ? Ok(result) : BadRequest(result); }
     [HttpGet]
-    public async Task<IActionResult> Listar() => Ok(await _service.ListarAsync(User.GetUserId()));
+    public async Task<IActionResult> Listar()
+    {
+        var result = await _service.ListarAsync(User.GetUserId());
+        return result.Success ? Ok(result) : BadRequest(result);
+    }
     [HttpGet("{id:int}")]
     public async Task<IActionResult> Obter(int id) { var result = await _service.ObterAsync(User.GetUserId(), id); return result.Success ? Ok(result) : NotFound(result); }
     [HttpDelete("{id:int}")]

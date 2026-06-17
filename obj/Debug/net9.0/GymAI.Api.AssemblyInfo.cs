@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GymAI.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a39a62bdd7ca124d1bab1c2238c31a0f7df89593")]
 [assembly: System.Reflection.AssemblyProductAttribute("GymAI.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GymAI.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
